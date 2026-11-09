@@ -15,17 +15,23 @@ More information about that action can be found in the [Readme.md](https://githu
 This project can also be used to start a shell on an GitHub actions runner. The first step is to start a codespace for this project.
 Once the codespace is started you can start a shell on a runner by running one the following command:
 
+- start-macos-15
+- start-macos-15-intel
+- start-macos-26
+- start-macos-26-intel
 - start-ubuntu-22
 - start-ubuntu-22-arm
 - start-ubuntu-24
 - start-ubuntu-24-arm
+- start-ubuntu-26
+- start-ubuntu-26-arm
 - start-ubuntu-slim
-- start-macos-15
-- start-macos-15-intel
-- start-macos-26
 - start-windows-11-arm
+- start-windows-11-vs2026-arm
 - start-windows-2022
 - start-windows-2025
+- start-windows-2025-vs2026
+- start-xcode-27
 
 These commands will start a workflow in this project and that require the following secrets to be set in the repository:
 
